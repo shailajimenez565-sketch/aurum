@@ -1,0 +1,126 @@
+body {
+    font-family: "Dancing Script", cursive;
+    margin: 0;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 1.5rem;
+    background-image: url(aurum.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: multiply;
+}
+
+.hero {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.hero-container {
+    margin-bottom: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.btn-primario {
+    font-family:"Dancing Script", cursive;
+    background-color: rgb(117, 90, 59);
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.btn-primario:hover {
+    background-color: rgb(117, 90, 59); 
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 15px  rgb(108, 97, 72);
+}
+
+.producto{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,215,0,0.3);
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    background-color: rgb(117, 90, 59); 
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 15px  rgb(108, 97, 72);
+        font-family:"Dancing Script", cursive;
+    background-color: rgb(117, 90, 59);
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.productos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    
+}
+
+.busqueda{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.producto {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    width: 200px;            
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    
+}
+.precio{
+    cursor: pointer;
+    transition: 3s;
+}
+.producto:hover{
+    transform: translateY(-10px) scale(1.05);
+}
+
+.contenido{
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    
+}
+
+.contenido a {
+    color: white;
+    text-decoration: none;
+}
